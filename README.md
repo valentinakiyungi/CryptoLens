@@ -23,9 +23,6 @@ Real-time prices · Bitcoin whale tracking · Fear & Greed sentiment · AI resea
 
 </div>
 
-> [!WARNING]
-> **Research tool only, not financial advice.** Crypto assets are highly volatile and you can lose everything you invest. AI-written text can be wrong or out of date. Always do your own research.
-
 ---
 
 ## Table of contents

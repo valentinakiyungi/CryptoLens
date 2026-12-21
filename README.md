@@ -218,10 +218,40 @@ src/
 
 ## Roadmap
 
-- [ ] Price alerts and watchlists
-- [ ] Ethereum and Solana large-transfer tracking
-- [ ] Persistent accounts for portfolio sync
-- [ ] Automated tests and CI
+CryptoLens grows in small steps that each ship something usable. Reliability work comes first, because every feature depends on free APIs that can change or rate-limit without notice. Ideas and feedback are welcome in [Issues](../../issues).
+
+### ✅ Shipped
+
+- [x] Market terminal: top-10 ticker, TradingView chart, global market stats
+- [x] AI token research grounded in live CoinGecko data, with Markdown export
+- [x] Whale Watch: large unconfirmed Bitcoin transactions with size filters, mempool and fees
+- [x] Market Pulse: Fear & Greed history, dominance, trending coins and headlines
+- [x] Portfolio tracker and Academy with progress, saved in the browser
+- [x] Stale-on-error caching, Gemini model fallback and a per-IP limit on AI reports
+
+### 🔧 Next: reliability
+
+| Item | Why |
+|---|---|
+| Tests for the data parsers and API routes, run in CI on every pull request | Catch it early when a free API changes its response format |
+| Shared cache and rate limit (for example Upstash Redis) | Today each serverless instance keeps its own (see [Known limitations](#known-limitations)) |
+| "Cached data" notice on each widget, showing its age | Make it visible when a source is down and older data is being served |
+
+### 🧭 Planned: features
+
+| Item | Why |
+|---|---|
+| Watchlist of favourite coins, stored locally like the portfolio | Quick access to the coins you follow |
+| Browser price alerts when a watched coin crosses a level you set | Know about big moves without keeping the tab in view |
+| Portfolio history: value over time and profit or loss per holding | See how holdings have done, not just what they're worth now |
+| Ethereum and Solana large-transfer tracking | Whale Watch currently covers Bitcoin only |
+| Compare two tokens side by side in AI Analysis | Research choices between similar projects |
+
+### 💡 Exploring
+
+- Optional accounts to sync the portfolio and watchlist across devices
+- Labels for known exchange wallets, so whale transfers show where coins moved
+- More Academy lessons, with short quizzes
 
 ## License
 
